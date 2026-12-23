@@ -1,0 +1,40 @@
+GET http://localhost:3000/api/users
+
+###
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{ "name": "Ravi", "email": "ravi@example.com" }
+
+###
+GET http://localhost:3000/api/users/2
+
+###
+PUT http://localhost:3000/api/users/2
+Content-Type: application/json
+
+{ "name": "Ravi", "email": "ravi@example.com" }
+
+###
+DELETE http://localhost:3000/api/users/2
+
+###
+GET http://localhost:3000/api/posts
+
+###
+POST http://localhost:3000/api/posts
+Content-Type: application/json
+
+{ "author": "Ravi", "text": "Hello everyone" }
+
+###
+GET http://localhost:3000/api/posts/2
+
+###
+PUT http://localhost:3000/api/posts/2
+Content-Type: application/json
+
+{ "author": "Ravi", "text": "Hello everyone" }
+
+###
+DELETE http://localhost:3000/api/posts/2
